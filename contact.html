@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Stackly</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .contact-section {
+            padding-top: 150px;
+        }
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            background: rgba(0,0,0,0.5);
+            border: 1px solid var(--glass-border);
+            border-radius: 10px;
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            resize: vertical;
+        }
+        .contact-form input:focus, .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 10px rgba(0, 240, 255, 0.2);
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">STACKLY</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">
+          <img src="stackly.webp" alt="stackly logo" width="90px">
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="login.html" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Login</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Animated Background -->
+    <div class="animated-bg" style="position: fixed; background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1920&auto=format&fit=crop&fm=webp');">
+        <div class="grid-overlay"></div>
+    </div>
+
+    <section class="contact-section">
+        <div class="section-header">
+            <h1 class="brand-font" style="font-size: 3.5rem;">Get in Touch</h1>
+            <p>Ready to transform your IT infrastructure? Reach out to our experts today.</p>
+        </div>
+        
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2 class="brand-font" style="margin-bottom: 30px; font-size: 2rem;">Send us a message</h2>
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Message Sent!');">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" placeholder="Subject">
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+            
+            <div class="map-container">
+                <!-- Embedded Google Map targeting a tech hub location -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m3!1d3151.83543450937!2d144.9537353153162!3d-37.8172099797517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d4c2b349649%3A0xb6899234e561db11!2sEnvato!5e0!3m2!1sen!2sus!4v1611812952402!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <a href="index.html" class="nav-brand" style="margin-bottom: 20px;">
+                    <img src="stackly.webp" alt="stackly logo" width="90px">
+                </a>
+                <p>Building the technological foundation for tomorrow's industry leaders.</p>
+            </div>
+            <div class="footer-col">
+                <h3 class="brand-font">Quick Links</h3>
+                <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
+                    <li><a href="index.html" style="color: var(--text-secondary); text-decoration: none;">Home</a></li>
+                    <li><a href="blog.html" style="color: var(--text-secondary); text-decoration: none;">Blog</a></li>
+                    <li><a href="contact.html" style="color: var(--text-secondary); text-decoration: none;">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 class="brand-font">Connect</h3>
+                <div class="social-icons">
+                    <a href="404.html"><i data-lucide="twitter"></i></a>
+                    <a href="404.html"><i data-lucide="linkedin"></i></a>
+                    <a href="404.html"><i data-lucide="github"></i></a>
+                    <a href="404.html"><i data-lucide="instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 stackly. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

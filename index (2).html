@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly - Modern IT Solutions</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">STACKLY</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">
+            
+            <img src="stackly.webp" alt="stackly logo" width="90px">
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Login</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="animated-bg" style="background-image: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1920&auto=format&fit=crop&fm=webp');">
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1>Next-Gen IT Solutions for the Future</h1>
+            <p>Empowering businesses with cutting-edge technology, scalable cloud infrastructure, and advanced cybersecurity. Experience the real-time revolution with Stackly.</p>
+            <a href="#services" class="btn btn-primary">Discover More</a>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="section-header">
+            <h2 class="brand-font">Our IT Services</h2>
+            <p>We deliver comprehensive digital transformation tailored to your unique business needs.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <i data-lucide="cloud" class="service-icon"></i>
+                <h3 class="brand-font">Cloud Architecture</h3>
+                <p>Scalable, secure, and highly available cloud infrastructure deployment and management.</p>
+            </div>
+            <div class="service-card">
+                <i data-lucide="shield-check" class="service-icon"></i>
+                <h3 class="brand-font">Cybersecurity</h3>
+                <p>Advanced threat detection, zero-trust architecture, and 24/7 security monitoring.</p>
+            </div>
+            <div class="service-card">
+                <i data-lucide="database" class="service-icon"></i>
+                <h3 class="brand-font">Data Analytics</h3>
+                <p>Transform raw data into actionable intelligence with our real-time analytics platforms.</p>
+            </div>
+            <div class="service-card">
+                <i data-lucide="smartphone" class="service-icon"></i>
+                <h3 class="brand-font">App Development</h3>
+                <p>Custom mobile and web applications built with modern, performant technologies.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="about" style="background: rgba(10, 10, 15, 0.5); border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border);">
+        <div class="section-header">
+            <h2 class="brand-font">Why Choose Stackly?</h2>
+            <p>We blend innovative technology with strategic business insights.</p>
+        </div>
+        <div class="services-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+            <div style="text-align: center; padding: 20px;">
+                <i data-lucide="zap" style="color: var(--primary-color); width: 48px; height: 48px; margin-bottom: 15px;"></i>
+                <h3 class="brand-font" style="margin-bottom: 10px;">Lightning Fast</h3>
+                <p style="color: var(--text-secondary); font-size: 0.9rem;">Optimized architectures ensuring sub-second response times globally.</p>
+            </div>
+            <div style="text-align: center; padding: 20px;">
+                <i data-lucide="lock" style="color: var(--secondary-color); width: 48px; height: 48px; margin-bottom: 15px;"></i>
+                <h3 class="brand-font" style="margin-bottom: 10px;">Bank-grade Security</h3>
+                <p style="color: var(--text-secondary); font-size: 0.9rem;">End-to-end encryption and compliance with top security standards.</p>
+            </div>
+            <div style="text-align: center; padding: 20px;">
+                <i data-lucide="headphones" style="color: #00ff88; width: 48px; height: 48px; margin-bottom: 15px;"></i>
+                <h3 class="brand-font" style="margin-bottom: 10px;">24/7 Support</h3>
+                <p style="color: var(--text-secondary); font-size: 0.9rem;">Our dedicated engineering team is always on standby for you.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="technologies" class="reveal-on-scroll">
+        <div class="section-header">
+            <h2 class="brand-font">Technologies We Master</h2>
+            <p>Built on the shoulders of industry-leading software and infrastructure.</p>
+        </div>
+        <div class="tech-marquee">
+            <div class="tech-track">
+                <span>React.js</span>
+                <span>Node.js</span>
+                <span>AWS</span>
+                <span>Docker</span>
+                <span>Kubernetes</span>
+                <span>PostgreSQL</span>
+                <span>GraphQL</span>
+                <span>TypeScript</span>
+                <!-- Duplicate for seamless scroll -->
+                <span>React.js</span>
+                <span>Node.js</span>
+                <span>AWS</span>
+                <span>Docker</span>
+                <span>Kubernetes</span>
+                <span>PostgreSQL</span>
+                <span>GraphQL</span>
+                <span>TypeScript</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real-Time Network Status Section -->
+    <section id="network-status" style="position: relative; overflow: hidden; padding: 120px 5%; background: rgba(5, 5, 8, 0.5);">
+        <!-- Advanced floating background elements -->
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font" style="display: flex; align-items: center; justify-content: center; gap: 15px;">
+                <span class="live-indicator"></span> Live Global Infrastructure
+            </h2>
+            <p>Monitor our real-time network performance and threat mitigation.</p>
+        </div>
+
+        <div class="realtime-grid reveal-on-scroll">
+            <div class="realtime-card">
+                <i data-lucide="globe" class="realtime-icon"></i>
+                <h4 style="color: var(--text-secondary); margin-bottom: 10px;">Active Global Nodes</h4>
+                <div class="realtime-value brand-font" id="rt-nodes">14,208</div>
+                <div class="realtime-chart-mini">
+                    <div class="bar pulse-bar"></div>
+                    <div class="bar pulse-bar" style="animation-delay: 0.2s;"></div>
+                    <div class="bar pulse-bar" style="animation-delay: 0.4s;"></div>
+                    <div class="bar pulse-bar" style="animation-delay: 0.1s;"></div>
+                    <div class="bar pulse-bar" style="animation-delay: 0.5s;"></div>
+                </div>
+            </div>
+            <div class="realtime-card">
+                <i data-lucide="zap" class="realtime-icon" style="color: var(--secondary-color);"></i>
+                <h4 style="color: var(--text-secondary); margin-bottom: 10px;">Requests / Second</h4>
+                <div class="realtime-value brand-font" id="rt-requests" style="color: var(--secondary-color);">842,105</div>
+                <div class="realtime-chart-mini">
+                    <div class="bar pulse-bar" style="background: var(--secondary-color);"></div>
+                    <div class="bar pulse-bar" style="background: var(--secondary-color); animation-delay: 0.3s;"></div>
+                    <div class="bar pulse-bar" style="background: var(--secondary-color); animation-delay: 0.1s;"></div>
+                    <div class="bar pulse-bar" style="background: var(--secondary-color); animation-delay: 0.4s;"></div>
+                    <div class="bar pulse-bar" style="background: var(--secondary-color); animation-delay: 0.2s;"></div>
+                </div>
+            </div>
+            <div class="realtime-card">
+                <i data-lucide="shield-alert" class="realtime-icon" style="color: #ff4a4a;"></i>
+                <h4 style="color: var(--text-secondary); margin-bottom: 10px;">Threats Mitigated (24h)</h4>
+                <div class="realtime-value brand-font" id="rt-threats" style="color: #ff4a4a;">2,841,902</div>
+                <p style="color: #00ff88; font-size: 0.9rem; margin-top: 15px; display: flex; align-items: center; justify-content: center; gap: 5px;">
+                    <i data-lucide="check-circle" style="width: 16px; height: 16px;"></i> Network Secure
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Statistics Section -->
+    <section id="stats" style="background: rgba(5, 5, 8, 0.5);">
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">Our Impact by Numbers</h2>
+            <p>Proven results that drive business growth and innovation.</p>
+        </div>
+        <div class="stats-container reveal-on-scroll">
+            <div class="stat-counter">
+                <div class="stat-number" data-target="450">0</div>
+                <div class="stat-label">+ Happy Clients</div>
+            </div>
+            <div class="stat-counter">
+                <div class="stat-number" data-target="2500">0</div>
+                <div class="stat-label">+ Projects Delivered</div>
+            </div>
+            <div class="stat-counter">
+                <div class="stat-number" data-target="99">0</div>
+                <div class="stat-label">% Uptime SLA</div>
+            </div>
+            <div class="stat-counter">
+                <div class="stat-number" data-target="50">0</div>
+                <div class="stat-label">+ Team Members</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Workflow Section -->
+    <section id="workflow" style="position: relative; overflow: hidden;">
+        <div class="floating-shape shape-4"></div>
+        <div class="floating-shape shape-5"></div>
+        
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">Our Development Process</h2>
+            <p>A streamlined approach to digital excellence.</p>
+        </div>
+
+        <div class="workflow-container reveal-on-scroll">
+            <div class="workflow-step" style="animation-delay: 0s;">
+                <div class="workflow-number">01</div>
+                <div class="workflow-icon-circle">
+                    <i data-lucide="lightbulb"></i>
+                </div>
+                <h3 class="brand-font">Strategy & Planning</h3>
+                <p>In-depth analysis and strategic roadmap for your digital transformation journey.</p>
+            </div>
+            <div class="workflow-connector"></div>
+            <div class="workflow-step" style="animation-delay: 0.2s;">
+                <div class="workflow-number">02</div>
+                <div class="workflow-icon-circle">
+                    <i data-lucide="pencil"></i>
+                </div>
+                <h3 class="brand-font">Design & Architecture</h3>
+                <p>Beautiful UI/UX combined with robust backend architecture.</p>
+            </div>
+            <div class="workflow-connector"></div>
+            <div class="workflow-step" style="animation-delay: 0.4s;">
+                <div class="workflow-number">03</div>
+                <div class="workflow-icon-circle">
+                    <i data-lucide="code"></i>
+                </div>
+                <h3 class="brand-font">Development</h3>
+                <p>Agile development with continuous integration and testing.</p>
+            </div>
+            <div class="workflow-connector"></div>
+            <div class="workflow-step" style="animation-delay: 0.6s;">
+                <div class="workflow-number">04</div>
+                <div class="workflow-icon-circle">
+                    <i data-lucide="check-circle"></i>
+                </div>
+                <h3 class="brand-font">Launch & Support</h3>
+                <p>Seamless deployment with 24/7 monitoring and dedicated support.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Testimonials Section -->
+    <section id="testimonials" style="background: rgba(5, 5, 8, 0.5);">
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">What Our Clients Say</h2>
+            <p>Real experiences from industry leaders who trust us.</p>
+        </div>
+
+        <div class="testimonials-grid reveal-on-scroll">
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i data-lucide="star" class="star-icon"></i>
+                    <i data-lucide="star" class="star-icon"></i>
+                    <i data-lucide="star" class="star-icon"></i>
+                    <i data-lucide="star" class="star-icon"></i>
+                    <i data-lucide="star" class="star-icon"></i>
+                </div>
+                <p class="testimonial-text">"Stackly transformed our entire infrastructure. The team's expertise and dedication are unmatched."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">JM</div>
+                    <div>
+                        <p class="author-name">John Mitchell</p>
+                        <p class="author-role">CTO, TechVenture Inc</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i data-lucide="star" class="star-icon"></i>
+                    <i data-lucide="star" class="star-icon"></i>
+                    <i data-lucide="star" class="star-icon"></i>
+                    <i data-lucide="star" class="star-icon"></i>
+                    <i data-lucide="star" class="star-icon"></i>
+                </div>
+                <p class="testimonial-text">"Outstanding service quality and support. They went above and beyond our expectations."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">SR</div>
+                    <div>
+                        <p class="author-name">Sarah Rodriguez</p>
+                        <p class="author-role">CEO, Digital Minds Co</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i data-lucide="star" class="star-icon"></i>
+                    <i data-lucide="star" class="star-icon"></i>
+                    <i data-lucide="star" class="star-icon"></i>
+                    <i data-lucide="star" class="star-icon"></i>
+                    <i data-lucide="star" class="star-icon"></i>
+                </div>
+                <p class="testimonial-text">"Best decision we made. The ROI was incredible and delivered way faster than expected."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">MK</div>
+                    <div>
+                        <p class="author-name">Michael Kumar</p>
+                        <p class="author-role">Founder, Innovate Labs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Features Showcase Section -->
+    <section id="features-showcase" style="position: relative; overflow: hidden;">
+        <div class="floating-shape shape-6"></div>
+
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">Advanced Features</h2>
+            <p>Cutting-edge capabilities built for modern enterprises.</p>
+        </div>
+
+        <div class="features-showcase-grid reveal-on-scroll">
+            <div class="feature-showcase-item">
+                <div class="feature-icon-large">
+                    <i data-lucide="activity"></i>
+                </div>
+                <h3 class="brand-font">Real-Time Monitoring</h3>
+                <p>Live dashboards with instant alerts and performance metrics across all systems.</p>
+                <div class="feature-metric">
+                    <span class="metric-value">24/7</span>
+                    <span class="metric-label">Monitoring Active</span>
+                </div>
+            </div>
+
+            <div class="feature-showcase-item">
+                <div class="feature-icon-large">
+                    <i data-lucide="lock"></i>
+                </div>
+                <h3 class="brand-font">Enterprise Security</h3>
+                <p>Military-grade encryption with multi-factor authentication and compliance certifications.</p>
+                <div class="feature-metric">
+                    <span class="metric-value">256-bit</span>
+                    <span class="metric-label">AES Encryption</span>
+                </div>
+            </div>
+
+            <div class="feature-showcase-item">
+                <div class="feature-icon-large">
+                    <i data-lucide="zap"></i>
+                </div>
+                <h3 class="brand-font">Lightning Performance</h3>
+                <p>Sub-millisecond response times with global CDN and advanced caching strategies.</p>
+                <div class="feature-metric">
+                    <span class="metric-value">&lt;50ms</span>
+                    <span class="metric-label">Average Latency</span>
+                </div>
+            </div>
+
+            <div class="feature-showcase-item">
+                <div class="feature-icon-large">
+                    <i data-lucide="trending-up"></i>
+                </div>
+                <h3 class="brand-font">Scalability</h3>
+                <p>Auto-scaling infrastructure that grows with your business needs effortlessly.</p>
+                <div class="feature-metric">
+                    <span class="metric-value">10x</span>
+                    <span class="metric-label">Elastic Scaling</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Pricing Section -->
+    <section id="pricing" style="background: rgba(5, 5, 8, 0.5);">
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">Simple, Transparent Pricing</h2>
+            <p>Choose the perfect plan for your business needs.</p>
+        </div>
+
+        <div class="pricing-cards-container reveal-on-scroll">
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3 class="brand-font">Starter</h3>
+                    <p class="pricing-desc">Perfect for small projects</p>
+                </div>
+                <div class="pricing-amount">
+                    <span class="currency">$</span>
+                    <span class="price">299</span>
+                    <span class="period">/month</span>
+                </div>
+                <ul class="pricing-features">
+                    <li><i data-lucide="check" class="check-icon"></i> Up to 100 GB Storage</li>
+                    <li><i data-lucide="check" class="check-icon"></i> Basic Support</li>
+                    <li><i data-lucide="check" class="check-icon"></i> Single Server</li>
+                    <li><i data-lucide="x" class="x-icon"></i> Custom Domain</li>
+                    <li><i data-lucide="x" class="x-icon"></i> Advanced Analytics</li>
+                </ul>
+                <a href="contact.html" class="btn btn-primary" style="width: 100%; text-align: center;">Get Started</a>
+            </div>
+
+            <div class="pricing-card featured">
+                <div class="featured-badge">MOST POPULAR</div>
+                <div class="pricing-header">
+                    <h3 class="brand-font">Professional</h3>
+                    <p class="pricing-desc">For growing businesses</p>
+                </div>
+                <div class="pricing-amount">
+                    <span class="currency">$</span>
+                    <span class="price">799</span>
+                    <span class="period">/month</span>
+                </div>
+                <ul class="pricing-features">
+                    <li><i data-lucide="check" class="check-icon"></i> Up to 1 TB Storage</li>
+                    <li><i data-lucide="check" class="check-icon"></i> Priority Support</li>
+                    <li><i data-lucide="check" class="check-icon"></i> Multi-Server Setup</li>
+                    <li><i data-lucide="check" class="check-icon"></i> Custom Domain</li>
+                    <li><i data-lucide="x" class="x-icon"></i> Advanced Analytics</li>
+                </ul>
+                <a href="contact.html" class="btn btn-primary" style="width: 100%; text-align: center;">Get Started</a>
+            </div>
+
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3 class="brand-font">Enterprise</h3>
+                    <p class="pricing-desc">For large-scale operations</p>
+                </div>
+                <div class="pricing-amount">
+                    <span class="currency">Custom</span>
+                    <span class="price">Quote</span>
+                </div>
+                <ul class="pricing-features">
+                    <li><i data-lucide="check" class="check-icon"></i> Unlimited Storage</li>
+                    <li><i data-lucide="check" class="check-icon"></i> 24/7 Dedicated Support</li>
+                    <li><i data-lucide="check" class="check-icon"></i> Global Infrastructure</li>
+                    <li><i data-lucide="check" class="check-icon"></i> Custom Domain</li>
+                    <li><i data-lucide="check" class="check-icon"></i> Advanced Analytics</li>
+                </ul>
+                <a href="contact.html" class="btn btn-primary" style="width: 100%; text-align: center;">Contact Sales</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section reveal-on-scroll">
+        <div class="cta-content">
+            <h2 class="brand-font" style="font-size: 3rem; margin-bottom: 20px;">Ready to Upgrade Your Infrastructure?</h2>
+            <p style="font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 30px;">Join hundreds of modern enterprises scaling with Stackly.</p>
+            <a href="contact.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;">Get a Free Consultation</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-wrapper">
+            <!-- Newsletter Section -->
+            <div class="newsletter-section reveal-on-scroll">
+                <div class="newsletter-content">
+                    <h3 class="brand-font">Stay Updated</h3>
+                    <p>Subscribe to get the latest insights on IT solutions and digital transformation.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Main Footer Content -->
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="index.html" class="nav-brand" style="margin-bottom: 20px;">
+                       <img src="stackly.webp" alt="stackly logo" width="120px">
+                    </a>
+                    <p>Empowering businesses worldwide with cutting-edge IT solutions and cloud infrastructure.</p>
+                    <div class="footer-info" style="margin-top: 20px; font-size: 0.9rem;">
+                        <p style="color: var(--text-secondary); margin-bottom: 8px;">
+                            <i data-lucide="phone" style="width: 16px; height: 16px; display: inline-block; margin-right: 8px; vertical-align: middle;"></i>
+                            +1 (555) 123-4567
+                        </p>
+                        <p style="color: var(--text-secondary);">
+                            <i data-lucide="mail" style="width: 16px; height: 16px; display: inline-block; margin-right: 8px; vertical-align: middle;"></i>
+                            hello@stackly.io
+                        </p>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="brand-font">Services</h3>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="#services" class="footer-link">Cloud Architecture</a></li>
+                        <li><a href="#services" class="footer-link">Cybersecurity</a></li>
+                        <li><a href="#services" class="footer-link">Data Analytics</a></li>
+                        <li><a href="#services" class="footer-link">App Development</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="brand-font">Company</h3>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="blog.html" class="footer-link">Blog</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                        <li><a href="404.html" class="footer-link">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="brand-font">Quick Links</h3>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="index.html#services" class="footer-link">Our Services</a></li>
+                        <li><a href="index.html#pricing" class="footer-link">Pricing Plans</a></li>
+                        <li><a href="index.html#testimonials" class="footer-link">Testimonials</a></li>
+                        <li><a href="index.html#workflow" class="footer-link">Our Process</a></li>
+                        <li><a href="404.html" class="footer-link">FAQ</a></li>
+                        <li><a href="404.html" class="footer-link">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="brand-font">Follow Us</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 15px;">Connect with us on social media.</p>
+                    <div class="social-icons">
+                        <a href="404.html" class="social-icon-btn" title="Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2s9 5 20 5a9.5 9.5 0 00-9-5.5c4.75 2.25 7-7 7-7z"/></svg>
+                        </a>
+                        <a href="404.html" class="social-icon-btn" title="LinkedIn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="404.html" class="social-icon-btn" title="GitHub">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        </a>
+                        <a href="404.html" class="social-icon-btn" title="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4" fill="white"/><circle cx="18" cy="6" r="1" fill="white"/></svg>
+                        </a>
+                        <a href="404.html" class="social-icon-btn" title="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a6 6 0 00-6 6v3H7v4h2v8h4v-8h3l1-4h-4V8a1 1 0 011-1h3z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2026 Stackly. All rights reserved.</p>
+                <div class="footer-badges">
+                    <span class="badge"><i data-lucide="lock" style="width: 14px; height: 14px; display: inline; margin-right: 5px;"></i>Secure</span>
+                    <span class="badge"><i data-lucide="check" style="width: 14px; height: 14px; display: inline; margin-right: 5px;"></i>Certified</span>
+                    <span class="badge"><i data-lucide="zap" style="width: 14px; height: 14px; display: inline; margin-right: 5px;"></i>Fast</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

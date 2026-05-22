@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Stackly | IT Solutions & Cloud Architecture</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">STACKLY</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">
+         <img src="stackly.webp" alt="stackly logo" width="90px">
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html" class="active">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Login</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" style="padding-top: 100px;">
+        <div class="animated-bg" style="background-image: url('servi2.webp');">
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1>Our IT Services</h1>
+            <p>Comprehensive Digital Solutions Tailored to Your Business Needs</p>
+        </div>
+    </header>
+
+    <!-- Services Overview Section -->
+    <section style="padding: 100px 5%;">
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">What We Offer</h2>
+            <p>Cutting-edge IT solutions designed to transform your business</p>
+        </div>
+        <div class="services-grid" style="margin-top: 60px;">
+            <div class="service-card reveal-on-scroll">
+                <i data-lucide="cloud" class="service-icon"></i>
+                <h3 class="brand-font">Cloud Architecture</h3>
+                <p>Scalable, secure, and highly available cloud infrastructure deployment and management for your enterprise.</p>
+                <a href="#cloud-section" style="color: var(--primary-color); text-decoration: none; font-weight: 600; display: inline-flex; gap: 5px; margin-top: 15px;">
+                    Learn More <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i>
+                </a>
+            </div>
+
+            <div class="service-card reveal-on-scroll">
+                <i data-lucide="shield-check" class="service-icon"></i>
+                <h3 class="brand-font">Cybersecurity</h3>
+                <p>Advanced threat detection, zero-trust architecture, and 24/7 security monitoring to protect your assets.</p>
+                <a href="#security-section" style="color: var(--primary-color); text-decoration: none; font-weight: 600; display: inline-flex; gap: 5px; margin-top: 15px;">
+                    Learn More <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i>
+                </a>
+            </div>
+
+            <div class="service-card reveal-on-scroll">
+                <i data-lucide="database" class="service-icon"></i>
+                <h3 class="brand-font">Data Analytics</h3>
+                <p>Transform raw data into actionable intelligence with our real-time analytics platforms and insights.</p>
+                <a href="#analytics-section" style="color: var(--primary-color); text-decoration: none; font-weight: 600; display: inline-flex; gap: 5px; margin-top: 15px;">
+                    Learn More <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i>
+                </a>
+            </div>
+
+            <div class="service-card reveal-on-scroll">
+                <i data-lucide="smartphone" class="service-icon"></i>
+                <h3 class="brand-font">App Development</h3>
+                <p>Custom mobile and web applications built with modern, performant technologies and best practices.</p>
+                <a href="#app-section" style="color: var(--primary-color); text-decoration: none; font-weight: 600; display: inline-flex; gap: 5px; margin-top: 15px;">
+                    Learn More <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cloud Architecture Detailed Section -->
+    <section id="cloud-section" style="background: rgba(5, 5, 8, 0.5); padding: 100px 5%;">
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">Cloud Architecture Services</h2>
+            <p>Enterprise-Grade Cloud Solutions</p>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-top: 60px;">
+            <div class="reveal-on-scroll">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Cloud Architecture" style="border-radius: 20px; width: 100%; object-fit: cover;">
+            </div>
+            <div class="reveal-on-scroll">
+                <h3 class="brand-font" style="font-size: 1.8rem; margin-bottom: 20px; color: var(--text-primary);">Build Your Cloud Infrastructure</h3>
+                <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 20px;">
+                    We design and deploy scalable cloud architectures on AWS, Azure, and Google Cloud Platform. Our solutions ensure maximum uptime, performance, and cost-efficiency.
+                </p>
+                <ul style="list-style: none; gap: 15px; display: flex; flex-direction: column;">
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--primary-color); width: 20px; height: 20px;"></i>
+                        AWS & Multi-Cloud Management
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--primary-color); width: 20px; height: 20px;"></i>
+                        Kubernetes Orchestration
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--primary-color); width: 20px; height: 20px;"></i>
+                        Serverless Architecture
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--primary-color); width: 20px; height: 20px;"></i>
+                        Cost Optimization
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--primary-color); width: 20px; height: 20px;"></i>
+                        Disaster Recovery Planning
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cybersecurity Detailed Section -->
+    <section id="security-section" style="padding: 100px 5%;">
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">Cybersecurity Services</h2>
+            <p>Protect Your Assets with Advanced Security Solutions</p>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-top: 60px;">
+            <div class="reveal-on-scroll">
+                <h3 class="brand-font" style="font-size: 1.8rem; margin-bottom: 20px; color: var(--text-primary);">Enterprise-Level Security</h3>
+                <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 20px;">
+                    Our comprehensive security services protect your organization from evolving threats. We implement defense-in-depth strategies with continuous monitoring and rapid response.
+                </p>
+                <ul style="list-style: none; gap: 15px; display: flex; flex-direction: column;">
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--secondary-color); width: 20px; height: 20px;"></i>
+                        Threat Detection & Response
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--secondary-color); width: 20px; height: 20px;"></i>
+                        Vulnerability Management
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--secondary-color); width: 20px; height: 20px;"></i>
+                        Compliance & Auditing
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--secondary-color); width: 20px; height: 20px;"></i>
+                        Penetration Testing
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--secondary-color); width: 20px; height: 20px;"></i>
+                        Zero-Trust Architecture
+                    </li>
+                </ul>
+            </div>
+            <div class="reveal-on-scroll">
+                <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Cybersecurity" style="border-radius: 20px; width: 100%; object-fit: cover;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Analytics Detailed Section -->
+    <section id="analytics-section" style="background: rgba(5, 5, 8, 0.5); padding: 100px 5%;">
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">Data Analytics Services</h2>
+            <p>Turn Data into Strategic Insights</p>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-top: 60px;">
+            <div class="reveal-on-scroll">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Data Analytics" style="border-radius: 20px; width: 100%; object-fit: cover;">
+            </div>
+            <div class="reveal-on-scroll">
+                <h3 class="brand-font" style="font-size: 1.8rem; margin-bottom: 20px; color: var(--text-primary);">Data-Driven Decision Making</h3>
+                <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 20px;">
+                    Leverage the power of big data with our advanced analytics platforms. We help you extract meaningful insights and drive business growth through data intelligence.
+                </p>
+                <ul style="list-style: none; gap: 15px; display: flex; flex-direction: column;">
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: #00ff88; width: 20px; height: 20px;"></i>
+                        Real-Time Data Dashboards
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: #00ff88; width: 20px; height: 20px;"></i>
+                        Machine Learning Models
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: #00ff88; width: 20px; height: 20px;"></i>
+                        Data Warehouse Architecture
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: #00ff88; width: 20px; height: 20px;"></i>
+                        Business Intelligence Solutions
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: #00ff88; width: 20px; height: 20px;"></i>
+                        Predictive Analytics
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Development Detailed Section -->
+    <section id="app-section" style="padding: 100px 5%;">
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">App Development Services</h2>
+            <p>Build Modern Applications with Expert Teams</p>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-top: 60px;">
+            <div class="reveal-on-scroll">
+                <h3 class="brand-font" style="font-size: 1.8rem; margin-bottom: 20px; color: var(--text-primary);">Custom Application Development</h3>
+                <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 20px;">
+                    Our expert developers build scalable, performant applications tailored to your unique business requirements. From concept to deployment, we deliver excellence.
+                </p>
+                <ul style="list-style: none; gap: 15px; display: flex; flex-direction: column;">
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--primary-color); width: 20px; height: 20px;"></i>
+                        Web Applications (React, Vue, Angular)
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--primary-color); width: 20px; height: 20px;"></i>
+                        Mobile Apps (iOS & Android)
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--primary-color); width: 20px; height: 20px;"></i>
+                        Backend APIs & Microservices
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--primary-color); width: 20px; height: 20px;"></i>
+                        Progressive Web Apps
+                    </li>
+                    <li style="color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--primary-color); width: 20px; height: 20px;"></i>
+                        DevOps & CI/CD Pipeline
+                    </li>
+                </ul>
+            </div>
+            <div class="reveal-on-scroll">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=800&auto=format&fit=crop&fm=webp" alt="App Development" style="border-radius: 20px; width: 100%; object-fit: cover;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack Section -->
+    <section style="background: rgba(5, 5, 8, 0.5); padding: 100px 5%;">
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">Technology Stack</h2>
+            <p>Built on Industry-Leading Platforms</p>
+        </div>
+        <div class="tech-marquee" style="margin-top: 60px;">
+            <div class="tech-track">
+                <span>React.js</span>
+                <span>Node.js</span>
+                <span>AWS</span>
+                <span>Docker</span>
+                <span>Kubernetes</span>
+                <span>PostgreSQL</span>
+                <span>GraphQL</span>
+                <span>TypeScript</span>
+                <span>Python</span>
+                <span>Vue.js</span>
+                <!-- Duplicate for seamless scroll -->
+                <span>React.js</span>
+                <span>Node.js</span>
+                <span>AWS</span>
+                <span>Docker</span>
+                <span>Kubernetes</span>
+                <span>PostgreSQL</span>
+                <span>GraphQL</span>
+                <span>TypeScript</span>
+                <span>Python</span>
+                <span>Vue.js</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Process Section -->
+    <section style="padding: 100px 5%;">
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">Our Service Process</h2>
+            <p>How We Deliver Excellence</p>
+        </div>
+        <div class="workflow-container reveal-on-scroll" style="margin-top: 60px;">
+            <div class="workflow-step">
+                <div class="workflow-number">01</div>
+                <div class="workflow-icon-circle">
+                    <i data-lucide="lightbulb"></i>
+                </div>
+                <h3 class="brand-font">Discovery & Planning</h3>
+                <p>We analyze your requirements and develop a comprehensive strategy.</p>
+            </div>
+            <div class="workflow-connector"></div>
+            <div class="workflow-step">
+                <div class="workflow-number">02</div>
+                <div class="workflow-icon-circle">
+                    <i data-lucide="pencil"></i>
+                </div>
+                <h3 class="brand-font">Design & Architecture</h3>
+                <p>Our experts design scalable solutions tailored to your needs.</p>
+            </div>
+            <div class="workflow-connector"></div>
+            <div class="workflow-step">
+                <div class="workflow-number">03</div>
+                <div class="workflow-icon-circle">
+                    <i data-lucide="code"></i>
+                </div>
+                <h3 class="brand-font">Implementation</h3>
+                <p>We develop and deploy with agile methodologies and best practices.</p>
+            </div>
+            <div class="workflow-connector"></div>
+            <div class="workflow-step">
+                <div class="workflow-number">04</div>
+                <div class="workflow-icon-circle">
+                    <i data-lucide="check-circle"></i>
+                </div>
+                <h3 class="brand-font">Support & Optimization</h3>
+                <p>Ongoing support and continuous optimization for maximum ROI.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section reveal-on-scroll">
+        <div class="cta-content">
+            <h2 class="brand-font" style="font-size: 3rem; margin-bottom: 20px;">Ready to Get Started?</h2>
+            <p style="font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 30px;">Let's discuss how our services can transform your business.</p>
+            <a href="contact.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;">Schedule a Consultation</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-wrapper">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="index.html" class="nav-brand" style="margin-bottom: 20px;">
+                      <img src="stackly.webp" alt="stackly logo" width="90px">
+                    </a>
+                    <p>Empowering businesses worldwide with cutting-edge IT solutions and cloud infrastructure.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="brand-font">Services</h3>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="services.html#cloud-section" class="footer-link">Cloud Architecture</a></li>
+                        <li><a href="services.html#security-section" class="footer-link">Cybersecurity</a></li>
+                        <li><a href="services.html#analytics-section" class="footer-link">Data Analytics</a></li>
+                        <li><a href="services.html#app-section" class="footer-link">App Development</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="brand-font">Company</h3>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="blog.html" class="footer-link">Blog</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                        <li><a href="404.html" class="footer-link">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="brand-font">Quick Links</h3>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="services.html" class="footer-link">Our Services</a></li>
+                        <li><a href="pricing.html" class="footer-link">Pricing Plans</a></li>
+                        <li><a href="index.html#testimonials" class="footer-link">Testimonials</a></li>
+                        <li><a href="index.html#workflow" class="footer-link">Our Process</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="brand-font">Follow Us</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 15px;">Connect with us on social media.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon-btn" title="Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2s9 5 20 5a9.5 9.5 0 00-9-5.5c4.75 2.25 7-7 7-7z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon-btn" title="LinkedIn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="#" class="social-icon-btn" title="GitHub">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon-btn" title="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4" fill="white"/><circle cx="18" cy="6" r="1" fill="white"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2026 Stackly. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

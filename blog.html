@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Stackly</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .blog-header {
+            padding-top: 150px;
+            text-align: center;
+        }
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        .blog-card {
+            background: var(--surface-color);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        .blog-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-color);
+            box-shadow: 0 10px 20px rgba(0, 240, 255, 0.2);
+        }
+        .blog-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .blog-content {
+            padding: 25px;
+        }
+        .blog-date {
+            font-size: 0.85rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            display: block;
+        }
+        .blog-title {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+        .blog-excerpt {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">STACKLY</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">
+          <img src="stackly.webp" alt="stackly logo" width="90px">
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html" class="active">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Login</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Animated Background -->
+    <div class="animated-bg" style="position: fixed; background-image: url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1920&auto=format&fit=crop&fm=webp');">
+        <div class="grid-overlay"></div>
+    </div>
+
+    <section class="blog-header">
+        <h1 class="brand-font" style="font-size: 3.5rem;">Insights & News</h1>
+        <p style="color: var(--text-secondary); max-width: 600px; margin: 20px auto;">Stay updated with the latest trends in cloud computing, cybersecurity, and enterprise software.</p>
+        
+        <div class="blog-grid">
+            <article class="blog-card">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&fm=webp" alt="Blog Image" class="blog-img">
+                <div class="blog-content">
+                    <span class="blog-date">May 20, 2026</span>
+                    <h3 class="brand-font blog-title">The Future of Zero-Trust Architecture</h3>
+                    <p class="blog-excerpt">Why perimeter-based security is obsolete and how zero-trust protects your modern workforce.</p>
+                    <a href="#" style="color: var(--primary-color); text-decoration: none; font-weight: 500;">Read More &rarr;</a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&fm=webp" alt="Blog Image" class="blog-img">
+                <div class="blog-content">
+                    <span class="blog-date">May 15, 2026</span>
+                    <h3 class="brand-font blog-title">AI in Real-time Data Analytics</h3>
+                    <p class="blog-excerpt">Leveraging machine learning algorithms to process streams of data instantaneously.</p>
+                    <a href="#" style="color: var(--primary-color); text-decoration: none; font-weight: 500;">Read More &rarr;</a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&fm=webp" alt="Blog Image" class="blog-img">
+                <div class="blog-content">
+                    <span class="blog-date">May 10, 2026</span>
+                    <h3 class="brand-font blog-title">Migrating Legacy Systems to the Cloud</h3>
+                    <p class="blog-excerpt">A comprehensive guide to transitioning your enterprise applications without downtime.</p>
+                    <a href="#" style="color: var(--primary-color); text-decoration: none; font-weight: 500;">Read More &rarr;</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <a href="index.html" class="nav-brand" style="margin-bottom: 20px;">
+                    <img src="stackly.webp" alt="stackly logo" width="90px">
+                </a>
+                <p>Building the technological foundation for tomorrow's industry leaders.</p>
+            </div>
+            <div class="footer-col">
+                <h3 class="brand-font">Quick Links</h3>
+                <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
+                    <li><a href="index.html" style="color: var(--text-secondary); text-decoration: none;">Home</a></li>
+                    <li><a href="blog.html" style="color: var(--text-secondary); text-decoration: none;">Blog</a></li>
+                    <li><a href="contact.html" style="color: var(--text-secondary); text-decoration: none;">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 class="brand-font">Connect</h3>
+                <div class="social-icons">
+                    <a href="404.html"><i data-lucide="twitter"></i></a>
+                    <a href="404.html"><i data-lucide="linkedin"></i></a>
+                    <a href="404.html"><i data-lucide="github"></i></a>
+                    <a href="404.html"><i data-lucide="instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 stackly. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

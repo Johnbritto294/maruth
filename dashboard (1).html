@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Stackly</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body style="background: var(--bg-color); overflow: hidden;">
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">STACKLY</div>
+    </div>
+
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <a href="index.html" class="nav-brand">
+             <img src="stackly.webp" alt="stackly logo" width="90px">
+            </a>
+            <ul class="sidebar-nav">
+                <li><a href="#" class="active"><i data-lucide="layout-dashboard"></i> Overview</a></li>
+                <li><a href="#"><i data-lucide="server"></i> Servers</a></li>
+                <li><a href="#"><i data-lucide="shield-alert"></i> Security Logs</a></li>
+                <li><a href="#"><i data-lucide="activity"></i> Performance</a></li>
+                <li><a href="#"><i data-lucide="users"></i> Access Control</a></li>
+                <li style="margin-top: auto;"><a href="index.html" style="color: #ff4a4a;"><i data-lucide="log-out"></i> Logout</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-content">
+            <header class="dashboard-header">
+                <div>
+                    <h1 class="brand-font" style="font-size: 2rem;">Real-time Monitoring</h1>
+                    <p style="color: var(--text-secondary);">Welcome back, <span id="dashboard-username" style="color: var(--primary-color); font-weight: bold;">User</span>! <span id="dashboard-role" style="font-size: 0.8rem; background: var(--glass-bg); padding: 4px 10px; border-radius: 12px; border: 1px solid var(--primary-color); margin-left: 8px; color: #fff;">Role</span></p>
+                </div>
+                <div style="display: flex; gap: 15px; align-items: center;">
+                    <span style="display: flex; align-items: center; gap: 5px; color: #00ff88; font-size: 0.9rem;">
+                        <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #00ff88; box-shadow: 0 0 10px #00ff88;"></span>
+                        System Online
+                    </span>
+                    <button class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;"><i data-lucide="refresh-cw" style="width: 16px; height: 16px; margin-right: 5px;"></i> Sync Data</button>
+                </div>
+            </header>
+
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                        <p style="color: var(--text-secondary);">Active Servers</p>
+                        <i data-lucide="server" style="color: var(--primary-color);"></i>
+                    </div>
+                    <div class="value">142</div>
+                    <p style="color: #00ff88; font-size: 0.85rem; margin-top: 5px;">↑ 12% from last week</p>
+                </div>
+                <div class="stat-card">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                        <p style="color: var(--text-secondary);">Network Traffic</p>
+                        <i data-lucide="activity" style="color: var(--secondary-color);"></i>
+                    </div>
+                    <div class="value" style="color: var(--secondary-color);">8.4 TB</div>
+                    <p style="color: #ff4a4a; font-size: 0.85rem; margin-top: 5px;">↓ 2% from last week</p>
+                </div>
+                <div class="stat-card">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                        <p style="color: var(--text-secondary);">Threats Blocked</p>
+                        <i data-lucide="shield" style="color: #ffaa00;"></i>
+                    </div>
+                    <div class="value" style="color: #ffaa00;" id="threat-counter">8,492</div>
+                    <p style="color: var(--text-secondary); font-size: 0.85rem; margin-top: 5px;">Real-time scanning active</p>
+                </div>
+            </div>
+
+            <div class="stat-grid" style="grid-template-columns: 2fr 1fr;">
+                <div class="stat-card">
+                    <h3 class="brand-font" style="margin-bottom: 20px;">Server Load Visualization</h3>
+                    <div class="chart-placeholder">
+                        <div class="chart-bar" style="height: 40%;"></div>
+                        <div class="chart-bar" style="height: 60%;"></div>
+                        <div class="chart-bar" style="height: 30%;"></div>
+                        <div class="chart-bar" style="height: 80%;"></div>
+                        <div class="chart-bar" style="height: 50%;"></div>
+                        <div class="chart-bar" style="height: 90%;"></div>
+                        <div class="chart-bar" style="height: 45%;"></div>
+                        <div class="chart-bar" style="height: 75%;"></div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <h3 class="brand-font" style="margin-bottom: 20px;">Recent Alerts</h3>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 15px;">
+                        <li style="display: flex; gap: 10px; align-items: center; font-size: 0.9rem;">
+                            <i data-lucide="alert-circle" style="color: #ff4a4a; width: 16px; height: 16px;"></i>
+                            High CPU usage on Node-04
+                        </li>
+                        <li style="display: flex; gap: 10px; align-items: center; font-size: 0.9rem;">
+                            <i data-lucide="check-circle" style="color: #00ff88; width: 16px; height: 16px;"></i>
+                            Database backup completed
+                        </li>
+                        <li style="display: flex; gap: 10px; align-items: center; font-size: 0.9rem;">
+                            <i data-lucide="info" style="color: var(--primary-color); width: 16px; height: 16px;"></i>
+                            New user role created
+                        </li>
+                        <li style="display: flex; gap: 10px; align-items: center; font-size: 0.9rem;">
+                            <i data-lucide="shield-alert" style="color: #ffaa00; width: 16px; height: 16px;"></i>
+                            Unusual login attempt blocked
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+    <script>
+        lucide.createIcons();
+        
+        // Simulate real-time data update
+        setInterval(() => {
+            const counter = document.getElementById('threat-counter');
+            if (counter) {
+                let current = parseInt(counter.innerText.replace(',', ''));
+                counter.innerText = (current + Math.floor(Math.random() * 3)).toLocaleString();
+            }
+            
+            // Randomize chart heights for real-time feel
+            const bars = document.querySelectorAll('.chart-bar');
+            bars.forEach(bar => {
+                const randomHeight = Math.floor(Math.random() * 60) + 20; // 20% to 80%
+                bar.style.height = randomHeight + '%';
+                bar.style.transition = 'height 1s ease-in-out';
+            });
+        }, 3000);
+    </script>
+</body>
+</html>

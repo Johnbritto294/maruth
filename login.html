@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Stackly</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">STACKLY</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">
+         <img src="stackly.webp" alt="stackly logo" width="90px">
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Animated Background -->
+    <div class="animated-bg" style="position: fixed; background-image: url('https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=1920&auto=format&fit=crop&fm=webp');">
+        <div class="grid-overlay"></div>
+    </div>
+
+    <div class="auth-container">
+        <div class="auth-box">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <img src="stackly.webp" alt="stackly logo" width="90px">
+                <h2 class="brand-font">Secure Login</h2>
+                <p style="color: var(--text-secondary); font-size: 0.9rem;">Access your Stackly Dashboard</p>
+            </div>
+            
+            <form id="loginForm">
+                <div class="input-group">
+                    <input type="email" id="email" required>
+                    <label>Email Address</label>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="password" required>
+                    <label>Password</label>
+                </div>
+                <div class="input-group">
+                    <select id="userRole" required class="role-select">
+                        <option value="" disabled selected>Select Your Role</option>
+                        <option value="Administrator">Administrator</option>
+                        <option value="IT Manager">IT Manager</option>
+                        <option value="Security Analyst">Security Analyst</option>
+                        <option value="Client">Client User</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 20px;"> Login <i data-lucide="arrow-right" style="width: 18px; height: 18px; vertical-align: middle; margin-left: 5px;"></i></button>
+            </form>
+            <p style="text-align: center; margin-top: 20px; color: var(--text-secondary); font-size: 0.9rem;">Don't have an account? <a href="signup.html" style="color: var(--primary-color); text-decoration: none;">Sign Up</a></p>
+           
+    </div>
+
+    <script src="assets/js/script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

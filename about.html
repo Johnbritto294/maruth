@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Stackly | Modern IT Solutions</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">STACKLY</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">
+          <img src="stackly.webp" alt="stackly logo" width="90px">
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Login</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" style="padding-top: 100px;">
+        <div class="animated-bg" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1920&auto=format&fit=crop&fm=webp');">
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1>About Stackly</h1>
+            <p>Pioneering Digital Innovation Since 2018 - Your Trusted Partner in IT Transformation</p>
+        </div>
+    </header>
+
+    <!-- Our Story Section -->
+    <section style="padding: 100px 5%;">
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">Our Story</h2>
+            <p>From Vision to Reality</p>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-top: 50px;">
+            <div class="reveal-on-scroll">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Team" style="border-radius: 20px; width: 100%; object-fit: cover;">
+            </div>
+            <div class="reveal-on-scroll">
+                <h3 class="brand-font" style="font-size: 1.8rem; margin-bottom: 20px; color: var(--text-primary);">Building the Future Together</h3>
+                <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 20px;">
+                    Stackly was founded in 2018 by a team of visionary engineers and entrepreneurs who believed that every business deserves access to world-class IT solutions. We started with a simple mission: to transform how organizations approach cloud infrastructure and digital transformation.
+                </p>
+                <p style="color: var(--text-secondary); line-height: 1.8;">
+                    Today, we're proud to serve over 450 clients across the globe, delivering cutting-edge solutions that enable businesses to scale, secure, and succeed in the digital economy. Our commitment to excellence, innovation, and customer success drives everything we do.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission, Vision, Values -->
+    <section style="background: rgba(5, 5, 8, 0.5); padding: 100px 5%;">
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">Mission, Vision & Values</h2>
+            <p>What Drives Us Forward</p>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: 60px;">
+            <div class="service-card reveal-on-scroll">
+                <div style="font-size: 3rem; margin-bottom: 20px;">
+                    <i data-lucide="target" style="color: var(--primary-color); width: 50px; height: 50px;"></i>
+                </div>
+                <h3 class="brand-font">Our Mission</h3>
+                <p style="color: var(--text-secondary);">
+                    To empower businesses of all sizes with innovative, scalable, and secure IT solutions that drive growth and digital transformation in a constantly evolving technological landscape.
+                </p>
+            </div>
+
+            <div class="service-card reveal-on-scroll">
+                <div style="font-size: 3rem; margin-bottom: 20px;">
+                    <i data-lucide="eye" style="color: var(--secondary-color); width: 50px; height: 50px;"></i>
+                </div>
+                <h3 class="brand-font">Our Vision</h3>
+                <p style="color: var(--text-secondary);">
+                    To become the most trusted and innovative IT solutions provider globally, recognized for our commitment to excellence, customer success, and transformative technology leadership.
+                </p>
+            </div>
+
+            <div class="service-card reveal-on-scroll">
+                <div style="font-size: 3rem; margin-bottom: 20px;">
+                    <i data-lucide="heart" style="color: #00ff88; width: 50px; height: 50px;"></i>
+                </div>
+                <h3 class="brand-font">Our Values</h3>
+                <p style="color: var(--text-secondary);">
+                    Innovation, Integrity, Excellence, Customer-Centricity, and Sustainability guide every decision we make and every solution we deliver.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section style="padding: 100px 5%;">
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">Meet Our Leadership Team</h2>
+            <p>Visionary Leaders Driving Innovation</p>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; margin-top: 60px;">
+            <div class="testimonial-card reveal-on-scroll" style="text-align: center;">
+                <div style="width: 120px; height: 120px; background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; font-size: 3rem; font-weight: 800;">
+                    AK
+                </div>
+                <h3 class="brand-font">Arjun Kapoor</h3>
+                <p style="color: var(--secondary-color); margin-bottom: 10px;">CEO & Co-Founder</p>
+                <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                    20+ years of experience in cloud infrastructure and enterprise solutions. Former VP of Engineering at leading tech companies.
+                </p>
+            </div>
+
+            <div class="testimonial-card reveal-on-scroll" style="text-align: center;">
+                <div style="width: 120px; height: 120px; background: linear-gradient(135deg, var(--secondary-color), #00ff88); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; font-size: 3rem; font-weight: 800;">
+                    RP
+                </div>
+                <h3 class="brand-font">Radhika Patel</h3>
+                <p style="color: var(--secondary-color); margin-bottom: 10px;">CTO & Co-Founder</p>
+                <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                    Full-stack technologist with expertise in Kubernetes, microservices, and distributed systems architecture.
+                </p>
+            </div>
+
+            <div class="testimonial-card reveal-on-scroll" style="text-align: center;">
+                <div style="width: 120px; height: 120px; background: linear-gradient(135deg, #00ff88, var(--primary-color)); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; font-size: 3rem; font-weight: 800;">
+                    VJ
+                </div>
+                <h3 class="brand-font">Vikram Joshi</h3>
+                <p style="color: var(--secondary-color); margin-bottom: 10px;">VP of Sales & Partnerships</p>
+                <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                    15+ years in enterprise sales and business development, driving customer success at scale.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Statistics -->
+    <section style="background: rgba(5, 5, 8, 0.5); padding: 100px 5%;">
+        <div class="section-header reveal-on-scroll">
+            <h2 class="brand-font">Why Choose Stackly</h2>
+            <p>Industry-Leading Performance and Trust</p>
+        </div>
+        <div class="stats-container reveal-on-scroll" style="margin-top: 60px;">
+            <div class="stat-counter">
+                <div class="stat-number" data-target="450">450</div>
+                <div class="stat-label">+ Global Clients</div>
+            </div>
+            <div class="stat-counter">
+                <div class="stat-number" data-target="2500">2500</div>
+                <div class="stat-label">+ Projects Delivered</div>
+            </div>
+            <div class="stat-counter">
+                <div class="stat-number" data-target="99">99.9</div>
+                <div class="stat-label">% Uptime SLA</div>
+            </div>
+            <div class="stat-counter">
+                <div class="stat-number" data-target="50">50</div>
+                <div class="stat-label">+ Team Members</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section reveal-on-scroll">
+        <div class="cta-content">
+            <h2 class="brand-font" style="font-size: 3rem; margin-bottom: 20px;">Ready to Partner with Us?</h2>
+            <p style="font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 30px;">Let's build the future of your business together.</p>
+            <a href="contact.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-wrapper">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="index.html" class="nav-brand" style="margin-bottom: 20px;">
+                       <img src="stackly.webp" alt="stackly logo" width="120px">
+                    </a>
+                    <p>Empowering businesses worldwide with cutting-edge IT solutions and cloud infrastructure.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="brand-font">Services</h3>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="index.html#services" class="footer-link">Cloud Architecture</a></li>
+                        <li><a href="index.html#services" class="footer-link">Cybersecurity</a></li>
+                        <li><a href="index.html#services" class="footer-link">Data Analytics</a></li>
+                        <li><a href="index.html#services" class="footer-link">App Development</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="brand-font">Company</h3>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="blog.html" class="footer-link">Blog</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                        <li><a href="404.html" class="footer-link">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="brand-font">Quick Links</h3>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="index.html#services" class="footer-link">Our Services</a></li>
+                        <li><a href="pricing.html" class="footer-link">Pricing Plans</a></li>
+                        <li><a href="index.html#testimonials" class="footer-link">Testimonials</a></li>
+                        <li><a href="index.html#workflow" class="footer-link">Our Process</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="brand-font">Follow Us</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 15px;">Connect with us on social media.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon-btn" title="Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2s9 5 20 5a9.5 9.5 0 00-9-5.5c4.75 2.25 7-7 7-7z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon-btn" title="LinkedIn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="#" class="social-icon-btn" title="GitHub">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon-btn" title="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4" fill="white"/><circle cx="18" cy="6" r="1" fill="white"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2026 Stackly. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
